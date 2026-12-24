@@ -1,4 +1,4 @@
-# Enclave: повний українізатор
+# Повний українізатор Enclave
 
 ![Enclave](logo.png)
 
